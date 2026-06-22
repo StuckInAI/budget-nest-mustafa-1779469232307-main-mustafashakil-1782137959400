@@ -5,18 +5,19 @@ type StatCardProps = {
   label: string;
   value: string;
   icon: ReactNode;
-  tone?: 'emerald' | 'amber' | 'rose' | 'sky';
+  tone?: 'emerald' | 'amber' | 'rose' | 'sky' | 'green';
   hint?: string;
 };
 
 const tones: Record<string, string> = {
-  emerald: 'bg-emerald-50 text-emerald-700',
+  green: 'bg-green-50 text-green-700',
+  emerald: 'bg-green-50 text-green-700',
   amber: 'bg-amber-50 text-amber-700',
   rose: 'bg-rose-50 text-rose-700',
   sky: 'bg-sky-50 text-sky-700',
 };
 
-export default function StatCard({ label, value, icon, tone = 'emerald', hint }: StatCardProps) {
+export default function StatCard({ label, value, icon, tone = 'green', hint }: StatCardProps) {
   return (
     <div className="bg-white border border-slate-200 rounded-xl p-5 shadow-sm">
       <div className="flex items-start justify-between">

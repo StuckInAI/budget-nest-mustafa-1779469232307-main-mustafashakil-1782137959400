@@ -64,7 +64,7 @@ export default function ExpensesPage() {
                 key={f}
                 onClick={() => setFilter(f)}
                 className={`px-3 py-1.5 text-xs font-medium rounded-md capitalize ${
-                  filter === f ? 'bg-emerald-700 text-white' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
+                  filter === f ? 'bg-green-600 text-white' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
                 }`}
               >
                 {f}
@@ -82,7 +82,7 @@ export default function ExpensesPage() {
                 <div className="flex items-center gap-3 min-w-0">
                   <div
                     className={`w-10 h-10 rounded-lg flex items-center justify-center text-xs font-bold ${
-                      t.type === 'income' ? 'bg-emerald-50 text-emerald-700' : 'bg-rose-50 text-rose-700'
+                      t.type === 'income' ? 'bg-green-50 text-green-700' : 'bg-rose-50 text-rose-700'
                     }`}
                   >
                     {t.category.slice(0, 2).toUpperCase()}
@@ -93,7 +93,7 @@ export default function ExpensesPage() {
                   </div>
                 </div>
                 <div className="flex items-center gap-3">
-                  <div className={`text-sm font-semibold ${t.type === 'income' ? 'text-emerald-700' : 'text-rose-600'}`}>
+                  <div className={`text-sm font-semibold ${t.type === 'income' ? 'text-green-700' : 'text-rose-600'}`}>
                     {t.type === 'income' ? '+' : '-'} {formatPKR(t.amount)}
                   </div>
                   <button
@@ -120,7 +120,7 @@ export default function ExpensesPage() {
             </button>
             <button
               onClick={() => setForm({ ...form, type: 'income' })}
-              className={`px-3 py-2 rounded-lg text-sm font-medium ${form.type === 'income' ? 'bg-emerald-700 text-white' : 'bg-slate-100 text-slate-700'}`}
+              className={`px-3 py-2 rounded-lg text-sm font-medium ${form.type === 'income' ? 'bg-green-600 text-white' : 'bg-slate-100 text-slate-700'}`}
             >
               Income
             </button>

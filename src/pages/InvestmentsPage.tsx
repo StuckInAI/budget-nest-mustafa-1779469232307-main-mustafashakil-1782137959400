@@ -70,10 +70,10 @@ export default function InvestmentsPage() {
         </Card>
         <Card className="p-5">
           <div className="text-xs uppercase tracking-wider text-slate-500 font-medium">Total Return</div>
-          <div className={`mt-2 text-2xl font-bold ${totalReturn >= 0 ? 'text-emerald-700' : 'text-rose-600'}`}>
+          <div className={`mt-2 text-2xl font-bold ${totalReturn >= 0 ? 'text-green-700' : 'text-rose-600'}`}>
             {totalReturn >= 0 ? '+' : ''}{formatPKR(totalReturn)}
           </div>
-          <div className={`mt-1 text-xs font-medium ${totalReturn >= 0 ? 'text-emerald-700' : 'text-rose-600'}`}>
+          <div className={`mt-1 text-xs font-medium ${totalReturn >= 0 ? 'text-green-700' : 'text-rose-600'}`}>
             {returnPct.toFixed(2)}%
           </div>
         </Card>
@@ -107,7 +107,7 @@ export default function InvestmentsPage() {
                       <td className="py-3 pr-3 text-slate-600">{i.type}</td>
                       <td className="py-3 pr-3 text-right text-slate-900">{formatPKR(i.investedAmount)}</td>
                       <td className="py-3 pr-3 text-right text-slate-900">{formatPKR(i.currentValue)}</td>
-                      <td className={`py-3 pr-3 text-right font-medium ${ret >= 0 ? 'text-emerald-700' : 'text-rose-600'}`}>
+                      <td className={`py-3 pr-3 text-right font-medium ${ret >= 0 ? 'text-green-700' : 'text-rose-600'}`}>
                         <div className="flex items-center justify-end gap-1">
                           {ret >= 0 ? <TrendingUp className="w-3 h-3" /> : <TrendingDown className="w-3 h-3" />}
                           {pct.toFixed(1)}%

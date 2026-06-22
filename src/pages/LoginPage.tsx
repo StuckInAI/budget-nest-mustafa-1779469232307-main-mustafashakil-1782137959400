@@ -15,19 +15,19 @@ export default function LoginPage() {
   return (
     <div className="min-h-screen grid lg:grid-cols-2 bg-slate-50">
       {/* Left panel */}
-      <div className="hidden lg:flex flex-col justify-between p-12 bg-gradient-to-br from-emerald-700 to-emerald-900 text-white">
+      <div className="hidden lg:flex flex-col justify-between p-12 bg-gradient-to-br from-green-600 to-green-800 text-white">
         <div>
           <div className="flex items-center gap-3">
             <div className="w-11 h-11 rounded-xl bg-white/15 backdrop-blur flex items-center justify-center font-bold text-xl">H</div>
             <div>
               <div className="font-bold text-xl">Hisaab PK</div>
-              <div className="text-emerald-200 text-xs">Apna paisa, apna hisaab</div>
+              <div className="text-green-200 text-xs">Apna paisa, apna hisaab</div>
             </div>
           </div>
           <h1 className="mt-16 text-4xl font-bold leading-tight">
             Manage your money the smart Pakistani way.
           </h1>
-          <p className="mt-4 text-emerald-100 max-w-md">
+          <p className="mt-4 text-green-100 max-w-md">
             Track expenses in PKR, plan monthly budgets, monitor investments like PSX, mutual funds and gold,
             and stay on top of loans & credit card debt — all in one place.
           </p>
@@ -44,7 +44,7 @@ export default function LoginPage() {
               <div key={f.title} className="bg-white/10 backdrop-blur rounded-xl p-4">
                 <Icon className="w-5 h-5" />
                 <div className="mt-2 font-semibold text-sm">{f.title}</div>
-                <div className="text-xs text-emerald-100">{f.desc}</div>
+                <div className="text-xs text-green-100">{f.desc}</div>
               </div>
             );
           })}
@@ -55,7 +55,7 @@ export default function LoginPage() {
       <div className="flex items-center justify-center p-6 lg:p-12">
         <div className="w-full max-w-md">
           <div className="lg:hidden flex items-center gap-3 mb-8">
-            <div className="w-11 h-11 rounded-xl bg-emerald-700 flex items-center justify-center font-bold text-xl text-white">H</div>
+            <div className="w-11 h-11 rounded-xl bg-green-600 flex items-center justify-center font-bold text-xl text-white">H</div>
             <div>
               <div className="font-bold text-xl text-slate-900">Hisaab PK</div>
               <div className="text-slate-500 text-xs">Apna paisa, apna hisaab</div>
@@ -94,7 +94,7 @@ export default function LoginPage() {
               placeholder="Your name (e.g. Ali Raza)"
               value={guestName}
               onChange={(e: any) => setGuestName(e.target.value)}
-              className="w-full px-3 py-3 text-sm border border-slate-300 rounded-lg outline-none focus:border-emerald-600 focus:ring-2 focus:ring-emerald-100"
+              className="w-full px-3 py-3 text-sm border border-slate-300 rounded-lg outline-none focus:border-green-600 focus:ring-2 focus:ring-green-100"
             />
             <button
               onClick={() => loginAsGuest(guestName)}

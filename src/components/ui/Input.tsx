@@ -12,7 +12,7 @@ export default function Input({ label, className, ...rest }: InputProps) {
       <input
         {...rest}
         className={clsx(
-          'w-full px-3 py-2 text-sm border border-slate-300 rounded-lg outline-none focus:border-emerald-600 focus:ring-2 focus:ring-emerald-100 bg-white',
+          'w-full px-3 py-2 text-sm border border-slate-300 rounded-lg outline-none focus:border-green-600 focus:ring-2 focus:ring-green-100 bg-white',
           className
         )}
       />

@@ -38,7 +38,7 @@ export default function DashboardPage() {
           label="Monthly Income"
           value={formatPKR(income)}
           icon={<ArrowDownCircle className="w-5 h-5" />}
-          tone="emerald"
+          tone="green"
           hint="This month"
         />
         <StatCard
@@ -68,7 +68,7 @@ export default function DashboardPage() {
         <Card className="p-5 lg:col-span-2">
           <div className="flex items-center justify-between mb-4">
             <h2 className="font-semibold text-slate-900">Top expense categories</h2>
-            <Link to="/expenses" className="text-xs text-emerald-700 hover:underline">View all</Link>
+            <Link to="/expenses" className="text-xs text-green-700 hover:underline">View all</Link>
           </div>
           {catEntries.length === 0 ? (
             <div className="text-sm text-slate-500 py-8 text-center">No expenses recorded this month.</div>
@@ -81,7 +81,7 @@ export default function DashboardPage() {
                     <span className="text-slate-600">{formatPKR(val)}</span>
                   </div>
                   <div className="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
-                    <div className="h-full bg-emerald-500" style={{ width: (val / catMax) * 100 + '%' }} />
+                    <div className="h-full bg-green-500" style={{ width: (val / catMax) * 100 + '%' }} />
                   </div>
                 </div>
               ))}
@@ -92,7 +92,7 @@ export default function DashboardPage() {
         <Card className="p-5">
           <h2 className="font-semibold text-slate-900 mb-1">Net Worth</h2>
           <p className="text-xs text-slate-500">Investments minus debts</p>
-          <div className={`mt-4 text-3xl font-bold ${netWorth >= 0 ? 'text-emerald-700' : 'text-rose-600'}`}>
+          <div className={`mt-4 text-3xl font-bold ${netWorth >= 0 ? 'text-green-700' : 'text-rose-600'}`}>
             {formatPKR(netWorth)}
           </div>
           <div className="mt-6 space-y-3 text-sm">
@@ -106,7 +106,7 @@ export default function DashboardPage() {
             </div>
             <div className="flex items-center justify-between border-t pt-3">
               <span className="text-slate-500">Monthly savings</span>
-              <span className={`font-semibold ${income - expense >= 0 ? 'text-emerald-700' : 'text-rose-600'}`}>
+              <span className={`font-semibold ${income - expense >= 0 ? 'text-green-700' : 'text-rose-600'}`}>
                 {formatPKR(income - expense)}
               </span>
             </div>
@@ -117,7 +117,7 @@ export default function DashboardPage() {
       <Card className="p-5">
         <div className="flex items-center justify-between mb-4">
           <h2 className="font-semibold text-slate-900">Recent transactions</h2>
-          <Link to="/expenses" className="text-xs text-emerald-700 hover:underline">Manage</Link>
+          <Link to="/expenses" className="text-xs text-green-700 hover:underline">Manage</Link>
         </div>
         {recent.length === 0 ? (
           <div className="text-sm text-slate-500 py-8 text-center">No transactions yet.</div>
@@ -128,7 +128,7 @@ export default function DashboardPage() {
                 <div className="flex items-center gap-3">
                   <div
                     className={`w-9 h-9 rounded-lg flex items-center justify-center ${
-                      t.type === 'income' ? 'bg-emerald-50 text-emerald-700' : 'bg-rose-50 text-rose-700'
+                      t.type === 'income' ? 'bg-green-50 text-green-700' : 'bg-rose-50 text-rose-700'
                     }`}
                   >
                     <Wallet className="w-4 h-4" />
@@ -138,7 +138,7 @@ export default function DashboardPage() {
                     <div className="text-xs text-slate-500">{t.note || '—'} · {formatDate(t.date)}</div>
                   </div>
                 </div>
-                <div className={`text-sm font-semibold ${t.type === 'income' ? 'text-emerald-700' : 'text-rose-600'}`}>
+                <div className={`text-sm font-semibold ${t.type === 'income' ? 'text-green-700' : 'text-rose-600'}`}>
                   {t.type === 'income' ? '+' : '-'} {formatPKR(t.amount)}
                 </div>
               </div>

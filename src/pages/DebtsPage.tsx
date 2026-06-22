@@ -75,7 +75,7 @@ export default function DebtsPage() {
         </Card>
         <Card className="p-5">
           <div className="text-xs uppercase tracking-wider text-slate-500 font-medium">Paid Off</div>
-          <div className="mt-2 text-2xl font-bold text-emerald-700">{formatPKR(paidOff)}</div>
+          <div className="mt-2 text-2xl font-bold text-green-700">{formatPKR(paidOff)}</div>
         </Card>
         <Card className="p-5">
           <div className="text-xs uppercase tracking-wider text-slate-500 font-medium">Monthly Payments</div>

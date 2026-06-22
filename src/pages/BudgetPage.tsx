@@ -62,7 +62,7 @@ export default function BudgetPage() {
         </Card>
         <Card className="p-5">
           <div className="text-xs uppercase tracking-wider text-slate-500 font-medium">Remaining</div>
-          <div className={`mt-2 text-2xl font-bold ${totalLimit - totalSpent >= 0 ? 'text-emerald-700' : 'text-rose-600'}`}>
+          <div className={`mt-2 text-2xl font-bold ${totalLimit - totalSpent >= 0 ? 'text-green-700' : 'text-rose-600'}`}>
             {formatPKR(totalLimit - totalSpent)}
           </div>
         </Card>
@@ -88,7 +88,7 @@ export default function BudgetPage() {
                       <div className="text-xs text-slate-500">{formatPKR(spent)} of {formatPKR(b.limit)}</div>
                     </div>
                     <div className="flex items-center gap-3">
-                      <span className={`text-sm font-semibold ${tone === 'rose' ? 'text-rose-600' : tone === 'amber' ? 'text-amber-600' : 'text-emerald-700'}`}>
+                      <span className={`text-sm font-semibold ${tone === 'rose' ? 'text-rose-600' : tone === 'amber' ? 'text-amber-600' : 'text-green-700'}`}>
                         {pct.toFixed(0)}%
                       </span>
                       <button

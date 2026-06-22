@@ -33,7 +33,7 @@ export default function AppLayout() {
         )}
       >
         <div className="h-16 flex items-center gap-2 px-6 border-b border-slate-200">
-          <div className="w-9 h-9 rounded-lg bg-emerald-700 flex items-center justify-center text-white font-bold">H</div>
+          <div className="w-9 h-9 rounded-lg bg-green-600 flex items-center justify-center text-white font-bold">H</div>
           <div>
             <div className="font-bold text-slate-900 leading-tight">Hisaab PK</div>
             <div className="text-[11px] text-slate-500">Personal Finance</div>
@@ -52,7 +52,7 @@ export default function AppLayout() {
                   clsx(
                     'flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-colors',
                     isActive
-                      ? 'bg-emerald-50 text-emerald-700'
+                      ? 'bg-green-50 text-green-700'
                       : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900'
                   )
                 }
